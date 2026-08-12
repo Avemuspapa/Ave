@@ -1,0 +1,18 @@
+[package]
+name = "ave-living"
+version = "0.1.0"
+edition = "2021"
+description = "Ave Living Meme — Conviction Economy program skeleton"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "ave_living"
+
+[features]
+default = []
+# Reserved for future Anchor/Solana BPF builds.
+anchor = []
+
+[dependencies]

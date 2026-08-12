@@ -1,0 +1,16 @@
+{
+  "name": "ave",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @ave/conviction-math && npm run build -w @ave/web",
+    "test": "cargo test --manifest-path programs/ave-living/Cargo.toml && npm run test -w @ave/conviction-math",
+    "dev": "npm run dev -w @ave/web",
+    "simulate": "node --experimental-strip-types scripts/simulate.ts"
+  }
+}

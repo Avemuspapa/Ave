@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ave — Living Meme. Conviction Economy.</title>
+    <meta
+      name="description"
+      content="Hold and your fee comes back. Sell early and diamond hands inherit what you forfeit. The meme evolves. The community owns it."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="mark" href="#top" aria-label="Ave home">AVE</a>
+      <nav>
+        <a href="#economy">Economy</a>
+        <a href="#evolve">Evolve</a>
+        <a href="#sim">Simulator</a>
+        <a class="nav-cta" href="https://github.com/Avemuspapa/Ave" target="_blank" rel="noreferrer">Protocol</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Ave hero">
+        <div class="hero-plane" aria-hidden="true">
+          <canvas id="living-form"></canvas>
+          <div class="hero-wash"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="brand">AVE</p>
+          <h1>Sell early.<br />Fund the diamond hands.</h1>
+          <p class="lede">
+            Hold and your own trading fee comes back. Dump early and survivors inherit what you forfeit.
+          </p>
+          <div class="cta-row">
+            <a class="cta primary" href="#sim">Run the conviction loop</a>
+            <a class="cta ghost" href="#economy">How it works</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="economy" class="section economy">
+        <p class="eyebrow">Conviction Economy</p>
+        <h2>Not reflections. Your fee. Your clock.</h2>
+        <p class="section-lede">
+          Buy opens a pending reward. Time unlocks it. Selling resets you — and feeds the people who stayed.
+        </p>
+        <ol class="flow">
+          <li>
+            <span class="step">01</span>
+            <h3>Buy</h3>
+            <p>Part of the fee lands in your pending conviction vault — not the creator’s pocket forever.</p>
+          </li>
+          <li>
+            <span class="step">02</span>
+            <h3>Hold</h3>
+            <p>1 day 10% · 7 days 30% · 30 days 70% · 90 days 100% (+ bonus path).</p>
+          </li>
+          <li>
+            <span class="step">03</span>
+            <h3>Sell early</h3>
+            <p>Unclaimed reward is forfeited to diamond hands, weighted by balance × hold time.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section bots">
+        <p class="eyebrow">Launch window</p>
+        <h2>Bots pay humans.</h2>
+        <p class="section-lede">
+          Elevated anti-sniper fees in the first seconds never go to the creator. After escrow, they redistribute to real buyers.
+        </p>
+      </section>
+
+      <section id="evolve" class="section evolve">
+        <p class="eyebrow">Living Meme</p>
+        <h2>The token remembers.</h2>
+        <p class="section-lede">
+          Milestones burn supply once. Metadata shifts form. Creator fee decays as the community grows. If the creator goes dark, takeover is already in the contract.
+        </p>
+        <ul class="pillars">
+          <li>
+            <h3>Creator Fee Decay</h3>
+            <p>Launch rent → community ownership as holders scale.</p>
+          </li>
+          <li>
+            <h3>Community Takeover</h3>
+            <p>CTO from block zero — inactivity or vote flips authorities.</p>
+          </li>
+          <li>
+            <h3>Living Supply</h3>
+            <p>First-time ATH burns write an irreversible diary into supply.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="sim" class="section sim">
+        <p class="eyebrow">Interactive</p>
+        <h2>Watch paper hands feed diamond hands.</h2>
+        <p class="section-lede">A local simulation of Ave math — no wallet, no chain.</p>
+
+        <div class="sim-shell" role="region" aria-label="Conviction simulator">
+          <div class="sim-controls">
+            <button type="button" id="btn-buy-alice">Alice buys</button>
+            <button type="button" id="btn-buy-bot">Bot snipes (t=0)</button>
+            <button type="button" id="btn-advance">Advance 7 days</button>
+            <button type="button" id="btn-sell-alice">Alice sells early</button>
+            <button type="button" id="btn-distribute">Pay diamond hands</button>
+            <button type="button" id="btn-reset" class="danger">Reset</button>
+          </div>
+          <pre id="sim-out" class="sim-out" aria-live="polite"></pre>
+        </div>
+      </section>
+
+      <section class="section close">
+        <p class="brand mini">AVE</p>
+        <h2>HOLD · CREATE · SPREAD · EVOLVE · COMMUNITY OWNS IT</h2>
+        <p class="section-lede">
+          Built for Solana with compatibility first: fee routing and PDAs over fragile Transfer-Hook tax games.
+        </p>
+        <a class="cta primary" href="https://github.com/Avemuspapa/Ave" target="_blank" rel="noreferrer">Read the protocol</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Ave Protocol</span>
+      <span>Living Meme + Conviction Economy</span>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
